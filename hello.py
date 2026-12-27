@@ -8,7 +8,8 @@ def greet(name: str) -> str:
 
 
 def farewell(name: str) -> str:
-    return f"Goodbye,{name}!"
+    """Return a farewell for the given name."""
+    return f"Goodbye, {name}!"
 
 
 if __name__ == "__main__":
